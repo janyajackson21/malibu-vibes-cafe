@@ -1,0 +1,27 @@
+/* Light Mode */
+body {
+    background-color: #fff3e6;
+    color: #3b2416;
+    transition: 0.3s;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background-color: #211710;
+    color: #fff3e6;
+}
+
+/* Theme Button */
+#theme-toggle {
+    background-color: #6b4226;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#theme-toggle:hover {
+    opacity: 0.8;
+}
